@@ -20,3 +20,9 @@ Two gates scan the same ticket. Both see an unused ticket before either writes t
 The comparison explains the bug. A separate exhaustive search checks the corrected model across all its reachable states. The result applies only to the rules and assumptions shown in the model.
 
 The first release will run locally, with curated scenarios and no account or hosted service.
+
+## What you'll learn
+
+Use Blood to model concurrent workflows, find counterexamples and explain exactly what a verification result guarantees.
+
+Explore the [learning goals](docs/learning/README.md) or start with [001 · Can two successful scans grant entry twice?](docs/learning/001-two-gates.md).
